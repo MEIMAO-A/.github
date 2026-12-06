@@ -21,9 +21,7 @@
 | :--- | :--- | :--- |
 | **[FolderGuard](https://github.com/MEIMAO-A/FolderGuard)** | 文件夹保护工具。 | C# |
 | **[ShutdownTimer](https://github.com/MEIMAO-A/ShutdownTimer)** | 关机定时器工具。 | C# |
-| **[github](https://github.com/MEIMAO-A/github)** | GitHub 相关仓库。 | - |
 
-> 注：仓库描述根据仓库名称推测，可根据实际项目功能进行修改。
 
 ---
 
